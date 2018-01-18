@@ -7,7 +7,7 @@ We are writing the most updated Swapy's technical documentation here.
 * Swapy Data Market - A data marketplace in which interested parties can exchange Financial ID's data with Swapy Tokens directly with the data owners (Development has not started yet).
 
 ### Prototypes
-* Prototype of the integration between Swapy Financial ID and Swapy Exchange using uPort as self-sovereign identity application. Learn more in [https://medium.com/@icaroharry/using-uport-to-manage-identity-and-signing-transactions-in-swapy-exchange-fdcffea19326](this blog post).
+* Prototype of the integration between Swapy Financial ID and Swapy Exchange using uPort as self-sovereign identity application. Learn more in [this blog post](https://medium.com/@icaroharry/using-uport-to-manage-identity-and-signing-transactions-in-swapy-exchange-fdcffea19326).
 
 ### Boilerplates
 * Electron/Muon boilerplate to build desktop apps using a D'App browser version. See the blog post here when it becomes available.
