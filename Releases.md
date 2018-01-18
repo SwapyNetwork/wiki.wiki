@@ -1,7 +1,7 @@
 ### Swapy Exchange
 * **Alpha v0.0.1 (Early October 2017):** Desktop-only version containing (1) Raise Funds and (2) Invest operations. (3) User identification and (4) Manage features are centralized services.
 * **Alpha v0.0.2 (Early December 2017):** Browser-only version with decentralized services only. Includes (1) Raise Funds, (2) Invest, (3) Identification through wallet address, (4) Manage, (5) Investment return, (6) Basic raising/investment KPIs.
-* **Alpha v0.0.3 (Mid January 2018):** Browser and Desktop versions including (7) Secondary Marketplace to re-sell you investment asset/loan, and (8) Allocate Swapy tokens as collateral for the fundraising/loans. See [checksum here](https://github.com/SwapyNetwork/wiki/wiki/Releases-Checksum).
+* **Alpha v0.0.3 (Mid January 2018):** Browser and Desktop versions including (7) Secondary Marketplace to re-sell you investment asset/loan, and (8) Allocate Swapy tokens as collateral for the fundraising/loans. Request access in our ["Try Alpha" webpage](https://www.swapy.network/download).
 * **Alpha v0.0.4 (Late February):** UI/UX redesign and (3) user identification through the first official release of Swapy Financial ID.
 
 ### Swapy Financial ID
