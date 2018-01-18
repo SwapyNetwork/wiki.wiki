@@ -8,6 +8,6 @@
 * **Alpha v0.0.1 (Mid February):** Mobile app to create a self-sovereign identity composed by Full name, email, phone number, document type, and document number. Possibility to store data on the IPFS using a Merkle Tree to organize it. Identity contracts to contain the wallet/address who controls it and the Merkle Tree IPFS hash to retrieve the tree e explore the data on the IPFS.
 
 ### Swapy Data Market
-* **Alpha v0.0.1 (after ICO):** Create an order to buy data with specific filters. Zero-Knowledge validation to determine if the identity who is trying to sell comply with the filter.
+* **Alpha v0.0.1 (after ICO):** Create an order to buy data with specific filters. Zero-Knowledge proof determining if the identity trying to sell data comply with the filter.
 
 
