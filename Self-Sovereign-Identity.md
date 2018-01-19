@@ -9,6 +9,8 @@ Let's define some terms we will use further, so you can use as a reference to un
 # Data Structure
 The financial identity data is granularly organized using a variation of a Merkle Tree. In this kind of tree, each content is written to the leaves of the tree. The parent node of each leaf is represented by the leaf's content hash, while the other non-leaf nodes are represented by a hash of their direct children hashes. In our case, we do not store the contents into the tree. If we did, to access one single leaf it would be needed to download the full tree, causing unnecessary network traffic. Therefore, the leaf node of our tree contains only the leaf content's location (e.g. IPFS hash) into the storage. It results in a much lighter tree, favoring granular data access.
 
+![Merkle Tree-like data structure](https://raw.githubusercontent.com/SwapyNetwork/wiki/master/images/tree.png)
+
 # Storage
 Instead of keeping the data into the Merkle Tree leaves, we separate the structure from the actual contents. We propose the use of the IPFS to store both parts encrypted. Into the Ethereum identity smart contract, we only write the encrypted Merkle Tree-like structure location (IPFS tree hash) into the IPFS. Since we store neither the data nor the tree structure inside the Ethereum blockchain, the gas cost to set up an identity is minimal. Yet, the location of an object stored into the IPFS is represented by its hash. Therefore, the location (tree hash) stored into the blockchain is enough to check the tree integrity. The tree by itself, holding the IPFS contents location (content hash) into its leaves is also enough to verify the whole financial identity integrity.
 
