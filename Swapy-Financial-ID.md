@@ -5,3 +5,6 @@ Swapy Financial ID is an ERC20 app wallet in which you can create your self-sove
 * Communicate with the connected D'Apps to sign transactions;
 * Share specific financial identity parts to other users;
 * Receive requests to sell your data;
+
+
+In progress...
