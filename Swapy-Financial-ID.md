@@ -6,7 +6,7 @@ Swapy Financial ID is an ERC20 app wallet in which you can create your self-sove
 * Share specific financial identity parts to other users;
 * Receive requests to sell your data;
 
-## Connect to other D'Apps and signing transactions
+## Connecting to D'Apps and signing transactions
 Users are able to connect to other D'Apps using their Swapy Financial ID. Swapy will provide a simple library in which D'Apps can use to integrate their identification/authorization to our self-sovereign identity. An integrated application can provide a QRCode (if it is a desktop/browser app) or a "Connect with Swapy" button (if it is a native mobile app) that dispatch an authorization request to the Swapy Financial ID app. The authorization request opens a channel between the Swapy Financial ID app and the D'App, so any transaction dispatched by the D'App may be signed by the ID wallet.
 
 ## Actively sharing data (single recipient)
