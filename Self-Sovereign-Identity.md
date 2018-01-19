@@ -2,9 +2,9 @@ As a standard for identification in the protocol, the peers rely on a self-sover
 
 Let's define some terms we will use further, so you can use as a reference to understand the details:
 
-* Content: A granular piece of data that composes the financial identity of an individual or organization.
-* Hash: A fingerprint of the data or content
-* Location: The data or content address. IPFS location is represented by the data/content hash.
+* **Content**: A granular piece of data that composes the financial identity of an individual or organization.
+* **Hash**: A fingerprint of the data or content
+* **Location**: The data or content address. IPFS location is represented by the data/content hash.
 
 ### Data Structure
 The financial identity data is granularly organized using a variation of a Merkle Tree. In this kind of tree, each content is written to the leaves of the tree. The parent node of each leaf is represented by the leaf's content hash, while the other non-leaf nodes are represented by a hash of their direct children hashes. In our case, we do not store the contents into the tree. If we did, to access one single leaf it would be needed to download the full tree, causing unnecessary network traffic. Therefore, the leaf node of our tree contains only the leaf content's location (e.g. IPFS hash) into the storage. It results in a much lighter tree, favoring granular data access.
