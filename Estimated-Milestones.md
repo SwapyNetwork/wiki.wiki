@@ -54,7 +54,7 @@ This page gives you details on the estimated technical milestones in our path to
 * **3rd quarter**: Adding insights feature to Swapy Data Market; BI area to analyze insights from the anonymous crowd;
 * **4th quarter**: Library of standard algorithms; Second Layer Beta release (main net);
 
-+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements
+`+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements`
 
 #### 2021:
 * Providing your own algorithm/model; 
@@ -62,7 +62,7 @@ This page gives you details on the estimated technical milestones in our path to
 * Creating data mining flows composed by the combination of multiple algorithms; 
 * Profiling tool to estimate the cost in time and in SWAPY to execute the parallel tasks; 
 
-+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements
+`+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements`
 
 #### 2022:
 * Stable releases of the three proposed DApps, protocol, and decentralized infrastructure.
