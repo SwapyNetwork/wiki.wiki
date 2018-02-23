@@ -47,3 +47,7 @@
 <sub><sup>1. As of now, the idea is to allow individuals and companies to ask for loans in the network through Swapy Financial ID; Then, the lenders raising money to operate the loans would have the option to analyze the requests and create fundraising assets from pre-approved loans; Investors would have access to details of the loans, such as the goal, interest rates charged, amount of money asked, among other characteristics to decide to invest.</sup></sub>
 
 #### 2020:
+* **1st quarter**: Auditing Swapy second layer; Performance testing; Security testing; Testing Homomorphic Cryptography and Encrypted Data Mining;
+* **2nd quarter**: Providing insights from data using the Swapy Network second layer; Library to ingest insights from Swapy Network decentralized parallel processing infrastructure (test net);
+* **3rd quarter**: Adding insights feature to Swapy Data Market; BI area to analyze insights from the anonymous crowd;
+* **4th quarter**: Library of standard algorithms; Providing your own algorithm/model; Consuming algorithms from other users in the network;
