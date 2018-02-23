@@ -14,13 +14,13 @@
 
 * Swapy Financial ID Alpha 0.0.1 - mobile app running on test net containing (a) Create an individual identity (name, email, birth date, monthly income - preliminar); (b) Read an identity from a QRCode; (c) Transfer SWAPY to the id owner after reading the QRCode; (d) Decentralized storage on IPFS; (e) Decentralized login for external DApps. **Estimated (Early April 2018)**
 
-* Swapy Financial ID Alpha 0.0.2 - mobile app running on test net including (a) Import wallet by seed words; (b) Import wallet by private key; (c) Forward transactions from external DApps through Swapy Financial ID by reading the transaction QRCode; (d) Share financial profile to another identity owner; (e) Sell financial profile to another identity owner; ** Estimated (Early June 2018) **
+* Swapy Financial ID Alpha 0.0.2 - mobile app running on test net including (a) Import wallet by seed words; (b) Import wallet by private key; (c) Forward transactions from external DApps through Swapy Financial ID by reading the transaction QRCode; (d) Share financial profile to another identity owner; (e) Sell financial profile to another identity owner; **Estimated (Early June 2018)**
 
-* Swapy Financial ID Alpha 0.0.3 - mobile app running on test net including (a) Create an organizational identity (registered name, date established, contact email, annual revenue); (b) Forward transactions using multi-sig organizational identities; ** Estimated (Mid July 2018) **
+* Swapy Financial ID Alpha 0.0.3 - mobile app running on test net including (a) Create an organizational identity (registered name, date established, contact email, annual revenue); (b) Forward transactions using multi-sig organizational identities; **Estimated (Mid July 2018)**
 
-* Swapy Financial ID Beta 0.1.0 - mobile app running on main net audited by our team, community, partners and third-party auditors. ** Estimated (Late August 2018) **
+* Swapy Financial ID Beta 0.1.0 - mobile app running on main net audited by our team, community, partners and third-party auditors. **Estimated (Late August 2018)**
 
-* Swapy Financial ID Beta 0.1.1 - mobile app running on main including (a) Connect with Swapy api for external DApps to onboard customers using Swapy Financial ID data; ** Estimated (Early October 2018) **
+* Swapy Financial ID Beta 0.1.1 - mobile app running on main including (a) Connect with Swapy api for external DApps to onboard customers using Swapy Financial ID data; **Estimated (Early October 2018)**
 
 ## Swapy Data Market Milestones
 
