@@ -35,3 +35,15 @@
 **Currently:** Planning PoS/Permissioned Second Layer on top of Ethereum for: (a) Decentralized replicated storage (IPFS-like (or customization) with some Hadoop Distributed File System features); (b) Decentralized parallel data processing; (c) Autonomous data match for data buy orders (testable via Swapy Data Market DApp);
 
 **Implementation estimated to start on 1st quarter of 2019**
+
+## Other Milestones
+
+#### 2019 
+1st quarter: Swapy Exchange, Swapy Financial ID and Swapy Data Market operating on main net;
+2nd quarter: Increasing the transparency of Swapy Exchange fundraising by enabling the lenders to disclose the pre-approved loans they are raising money for*;
+3rd quarter: Integration of Swapy Financial ID, Swapy Data Market and Swapy Exchange to the Swapy Network second layer;
+4th quarter: Release of a test network for the Swapy Network second layer (Proof-of-Stake or Permissioned);
+
+* As of now, the idea is to allow individuals and companies to ask for loans in the network through Swapy Financial ID; Then, the lenders raising money to operate the loans would have the option to analyze the requests and create fundraising assets from pre-approved loans; Investors would have access to details of the loans, such as the goal, interest rates charged, amount of money asked, among other characteristics to decide to invest.
+
+#### 2020:
