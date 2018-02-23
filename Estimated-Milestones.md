@@ -1,3 +1,5 @@
+This page gives you details on the estimated technical milestones in our path to provide Universal Access to Credit. Firstly, it describes the following expected releases for Swapy DApp suite (Swapy Exchange, Swapy Financial ID, and Swapy Data Market). Then, it provides details on the planned Swapy second layer as an extension of the Ethereum blockchain. Finally, it provides the main releases estimated year by year (2019 - 2022).
+
 ## Swapy Exchange Milestones
 
 * Swapy Exchange Alpha 0.0.1: desktop app running over test net in which full operational lenders or lending companies can raise funds from international investors. The users are able to (a) Create fundraising assets; (b) List active fundraising assets; (c) Invest in fundraising assets; (d) Return investment. **Delivered on date (Early October 2018)**
@@ -36,7 +38,7 @@
 
 **Implementation estimated to start on 1st quarter of 2019**
 
-## Other Milestones
+## Other (main) Milestones
 
 #### 2019 
 * **1st quarter**: Swapy Exchange, Swapy Financial ID and Swapy Data Market operating on main net;
@@ -50,4 +52,18 @@
 * **1st quarter**: Auditing Swapy second layer; Performance testing; Security testing; Testing Homomorphic Cryptography and Encrypted Data Mining;
 * **2nd quarter**: Providing insights from data using the Swapy Network second layer; Library to ingest insights from Swapy Network decentralized parallel processing infrastructure (test net);
 * **3rd quarter**: Adding insights feature to Swapy Data Market; BI area to analyze insights from the anonymous crowd;
-* **4th quarter**: Library of standard algorithms; Providing your own algorithm/model; Consuming algorithms from other users in the network;
+* **4th quarter**: Library of standard algorithms; Second Layer Beta release (main net);
+
+<sub><sup>+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements</sup></sub>
+
+#### 2021:
+* Providing your own algorithm/model; 
+* Consuming algorithms from other users in the network; 
+* Creating data mining flows composed by the combination of multiple algorithms; 
+* Profiling tool to estimate the cost in time and in SWAPY to execute the parallel tasks; 
+
+<sub><sup>+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements</sup></sub>
+
+#### 2022:
+* Stable releases of the three proposed DApps, protocol, and decentralized infrastructure.
+* Providing Universal Access to Credit by empowering the unbanked through decentralization.
