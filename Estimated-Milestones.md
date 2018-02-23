@@ -2,9 +2,9 @@ This page gives you details on the estimated technical milestones in our path to
 
 ## Swapy Exchange Milestones
 
-* Swapy Exchange Alpha 0.0.1: desktop app running over test net in which full operational lenders or lending companies can raise funds from international investors. The users are able to (a) Create fundraising assets; (b) List active fundraising assets; (c) Invest in fundraising assets; (d) Return investment. **Delivered on date (Early October 2018)**
+* Swapy Exchange Alpha 0.0.1: desktop app running over test net in which full operational lenders or lending companies can raise funds from international investors. The users are able to (a) Create fundraising assets; (b) List active fundraising assets; (c) Invest in fundraising assets; (d) Return investment. **Delivered on date (Early October 2017)**
 
-* Swapy Exchange Alpha 0.0.2: web app running over test net with (a) decentralization of services; (b) integration with Metamask. **Delivered on date (Late November 2018)**
+* Swapy Exchange Alpha 0.0.2: web app running over test net with (a) decentralization of services; (b) integration with Metamask. **Delivered on date (Late November 2017)**
 
 * Swapy Exchange Alpha 0.0.3: desktop and web app running on test net including (a) Add SWAPY as collateral; (b) Marketplace in which investors can re-sell their lending assets (IMPORTANT: For main net, feature (b) may need certain licenses depending on the jurisdictions). **Delivered on date (Early January 2018)**
 
