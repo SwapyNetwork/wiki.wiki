@@ -26,7 +26,7 @@ This page gives you details on the estimated technical milestones in our path to
 
 ## Swapy Data Market Milestones
 
-* Swapy Data Market Alpha 0.0.1 - web and desktop app running on test net containing (a) Set up identity sale; (b) Start a data buy order (single identity); (c) ZK-Proof to sell data; **Estimated (Mid October 2018)**
+* Swapy Data Market Alpha 0.0.1 - web and desktop app running on test net containing (a) Set up identity sale; (b) Start a data buy order (single identity); (c) Zero Knowledge Proof to sell data; **Estimated (Mid October 2018)**
 
 * Swapy Data Market Alpha 0.0.2 - web and desktop app running on test net containing (a) Start a data buy order (multiple identities); (b) Custom filters to set up a data buy order; (c) Audience estimatives based on data buy order parameters; **Estimated (Early January 2019)**
 
@@ -46,7 +46,7 @@ This page gives you details on the estimated technical milestones in our path to
 * **3rd quarter**: Integration of Swapy Financial ID, Swapy Data Market and Swapy Exchange to the Swapy Network second layer;
 * **4th quarter**: Release of a test network for the Swapy Network second layer (Proof-of-Stake or Permissioned);
 
-<sub><sup>1. As of now, the idea is to allow individuals and companies to ask for loans in the network through Swapy Financial ID; Then, the lenders raising money to operate the loans would have the option to analyze the requests and create fundraising assets from pre-approved loans; Investors would have access to details of the loans, such as the goal, interest rates charged, amount of money asked, among other characteristics to decide to invest.</sup></sub>
+`1. As of now, the idea is to allow individuals and companies to ask for loans in the network through Swapy Financial ID; Then, the lenders raising money to operate the loans would have the option to analyze the requests and create fundraising assets from pre-approved loans; Investors would have access to details of the loans, such as the goal, interest rates charged, amount of money asked, among other characteristics to decide to invest.`
 
 #### 2020:
 * **1st quarter**: Auditing Swapy second layer; Performance testing; Security testing; Testing Homomorphic Cryptography and Encrypted Data Mining;
@@ -54,7 +54,7 @@ This page gives you details on the estimated technical milestones in our path to
 * **3rd quarter**: Adding insights feature to Swapy Data Market; BI area to analyze insights from the anonymous crowd;
 * **4th quarter**: Library of standard algorithms; Second Layer Beta release (main net);
 
-<sub><sup>+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements</sup></sub>
++ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements
 
 #### 2021:
 * Providing your own algorithm/model; 
@@ -62,7 +62,7 @@ This page gives you details on the estimated technical milestones in our path to
 * Creating data mining flows composed by the combination of multiple algorithms; 
 * Profiling tool to estimate the cost in time and in SWAPY to execute the parallel tasks; 
 
-<sub><sup>+ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements</sup></sub>
++ Swapy Exchange, Swapy Financial ID, and Swapy Data Market improvements
 
 #### 2022:
 * Stable releases of the three proposed DApps, protocol, and decentralized infrastructure.
