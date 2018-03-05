@@ -8,7 +8,7 @@ This page gives you details on the estimated technical milestones in our path to
 
 * Swapy Exchange Alpha 0.0.3: desktop and web app running on test net including (a) Add SWAPY as collateral; (b) Marketplace in which investors can re-sell their lending assets (IMPORTANT: For main net, feature (b) may need certain licenses depending on the jurisdictions). **Delivered on date (Early January 2018)**
 
-* Swapy Exchange Alpha 0.0.4: test net version including integration with Swapy Financial ID (a) identification/login with Swapy Financial ID, self-sovereign identity; (b) transactions forwarded by the identity smart contract; (c) new user interface and experience (accordingly to the early adopters' feedback); (c) integration with at least one ERC20 stablecoin **Estimated (Early April 2018)**
+* Swapy Exchange Alpha 0.0.4: test net version including integration with Swapy Financial ID (a) identification/login with Swapy Financial ID, self-sovereign identity; (b) transactions forwarded by the identity smart contract; (c) new user interface and experience (accordingly to the early adopters' feedback); (d) integration with at least one ERC20 stablecoin. **Estimated (Early April 2018)**
 
 * Swapy Exchange Beta 0.1.0: main net version audited by our team, community, partners and third-party auditors. **Estimated (Early June 2018)**
 
